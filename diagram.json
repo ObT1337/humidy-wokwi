@@ -3,17 +3,22 @@
   "author": "humidy",
   "editor": "wokwi",
   "parts": [
-    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
-    { "type": "wokwi-dht22", "id": "dht1", "top": -120, "left": 180, "attrs": {} },
-    { "type": "wokwi-ir-receiver", "id": "ir1", "top": 120, "left": 260, "attrs": {} },
-    { "type": "wokwi-ir-remote", "id": "remote1", "top": -150, "left": 420, "attrs": {} }
+    { "type": "wokwi-esp32-devkit-v1", "id": "esp", "top": -20, "left": 20, "attrs": {} },
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": 180, "left": 20, "attrs": {} },
+    { "type": "wokwi-dht22", "id": "dht1", "top": 230, "left": 140, "attrs": {} },
+    { "type": "wokwi-ir-receiver", "id": "ir1", "top": 250, "left": 330, "attrs": {} },
+    { "type": "wokwi-ir-remote", "id": "remote1", "top": -180, "left": 400, "attrs": {} }
   ],
   "connections": [
-    [ "dht1:VCC", "esp:3V3", "red", [] ],
-    [ "dht1:SDA", "esp:D4", "green", [] ],
-    [ "dht1:GND", "esp:GND.1", "black", [] ],
-    [ "ir1:VCC", "esp:3V3", "red", [] ],
-    [ "ir1:DAT", "esp:D14", "green", [] ],
-    [ "ir1:GND", "esp:GND.2", "black", [] ]
+    [ "esp:3V3", "bb1:bp.1", "red", [] ],
+    [ "esp:GND.1", "bb1:bn.1", "black", [] ],
+    [ "dht1:VCC", "bb1:bp.6", "red", [] ],
+    [ "dht1:SDA", "bb1:5b", "green", [] ],
+    [ "esp:D4", "bb1:5a", "green", [] ],
+    [ "dht1:GND", "bb1:bn.6", "black", [] ],
+    [ "ir1:VCC", "bb1:bp.14", "red", [] ],
+    [ "ir1:DAT", "bb1:13b", "green", [] ],
+    [ "esp:D14", "bb1:13a", "green", [] ],
+    [ "ir1:GND", "bb1:bn.14", "black", [] ]
   ]
 }
