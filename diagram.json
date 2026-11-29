@@ -13,12 +13,12 @@
     [ "esp:3V3", "bb1:bp.1", "red", [] ],
     [ "esp:GND.1", "bb1:bn.1", "black", [] ],
     [ "dht1:VCC", "bb1:bp.6", "red", [] ],
-    [ "dht1:SDA", "bb1:5b", "green", [] ],
-    [ "esp:D4", "bb1:5a", "green", [] ],
+    [ "dht1:SDA", "bb1:5t.a", "green", [] ],
+    [ "esp:D4", "bb1:5t.b", "green", [] ],
     [ "dht1:GND", "bb1:bn.6", "black", [] ],
     [ "ir1:VCC", "bb1:bp.14", "red", [] ],
-    [ "ir1:DAT", "bb1:13b", "green", [] ],
-    [ "esp:D14", "bb1:13a", "green", [] ],
+    [ "ir1:DAT", "bb1:13t.a", "green", [] ],
+    [ "esp:D14", "bb1:13t.b", "green", [] ],
     [ "ir1:GND", "bb1:bn.14", "black", [] ]
   ]
 }
